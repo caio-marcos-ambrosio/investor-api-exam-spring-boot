@@ -1,0 +1,5 @@
+CREATE TABLE investor (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    invested_value DECIMAL(10, 2) NOT NULL
+);
