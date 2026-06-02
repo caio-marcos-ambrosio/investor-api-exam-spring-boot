@@ -26,7 +26,7 @@ Ao concluir esta atividade, o aluno será capaz de:
 
 ---
 
-## 🏗️ Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 java/com/flora/investment
@@ -56,7 +56,7 @@ java/com/flora/investment
 
 ---
 
-## 🔗 Endpoints Esperados
+## Endpoints Esperados
 
 | Método | Endpoint | Função |
 |--------|----------|--------|
@@ -69,7 +69,7 @@ java/com/flora/investment
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - Java 21
 - Spring Boot
